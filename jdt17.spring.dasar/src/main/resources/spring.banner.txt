@@ -1,0 +1,13 @@
+  888888 8888888b. 88888888888     d888   8888888888
+    "88b 888  "Y88b    888        d8888         d88P
+     888 888    888    888          888        d88P
+     888 888    888    888          888       d88P
+     888 888    888    888          888    88888888
+     888 888    888    888   888888 888     d88P
+     88P 888  .d88P    888          888    d88P
+     888 8888888P"     888        8888888 d88P
+   .d88P
+ .d88P"
+888P"
+${application.title} ${application.version}
+Powered by Spring Boot ${spring-boot.version}
